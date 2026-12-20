@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurar regla del calendario",
+        "description": "Selecciona calendarios y un preajuste o patrón personalizado.",
+        "data": {
+          "name": "Nombre de la regla",
+          "entities": "Calendarios",
+          "preset": "Preajuste",
+          "enabled": "Activado",
+          "priority": "Prioridad (gana la mayor)",
+          "language": "Idioma de eventos",
+          "translate": "Traducir o sustituir el título",
+          "show_icon": "Mostrar icono",
+          "color_mode": "Elemento a colorear",
+          "color": "Color personalizado (opcional)",
+          "icon": "Icono personalizado (opcional)",
+          "match_mode": "Tipo de coincidencia",
+          "pattern": "Patrón del evento",
+          "replacement": "Título sustituto (opcional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurar regla del calendario",
+        "description": "Selecciona calendarios y un preajuste o patrón personalizado.",
+        "data": {
+          "name": "Nombre de la regla",
+          "entities": "Calendarios",
+          "preset": "Preajuste",
+          "enabled": "Activado",
+          "priority": "Prioridad (gana la mayor)",
+          "language": "Idioma de eventos",
+          "translate": "Traducir o sustituir el título",
+          "show_icon": "Mostrar icono",
+          "color_mode": "Elemento a colorear",
+          "color": "Color personalizado (opcional)",
+          "icon": "Icono personalizado (opcional)",
+          "match_mode": "Tipo de coincidencia",
+          "pattern": "Patrón del evento",
+          "replacement": "Título sustituto (opcional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "selector": {
+    "preset": {
+      "options": {
+        "custom": "Regla personalizada",
+        "waste_lu": "Residuos de Luxemburgo",
+        "holidays_lu": "Festivos de Luxemburgo",
+        "holidays_fr": "Festivos de Francia",
+        "holidays_de": "Festivos de Alemania",
+        "holidays_ru": "Festivos de Rusia",
+        "birthdays": "Cumpleaños"
+      }
+    },
+    "color_mode": {
+      "options": {
+        "background": "Fondo",
+        "icon": "Solo icono",
+        "text": "Texto",
+        "none": "Sin color"
+      }
+    },
+    "match_mode": {
+      "options": {
+        "contains": "Contiene",
+        "exact": "Coincidencia exacta",
+        "regex": "Expresión regular simple"
+      }
+    },
+    "language": {
+      "options": {
+        "auto": "Automático",
+        "en": "English",
+        "ru": "Русский",
+        "fr": "Français",
+        "de": "Deutsch",
+        "lb": "Lëtzebuergesch",
+        "uk": "Українська",
+        "pt": "Português",
+        "it": "Italiano",
+        "es": "Español"
+      }
+    }
+  }
+}

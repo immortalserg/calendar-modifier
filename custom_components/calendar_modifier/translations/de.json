@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kalenderregel konfigurieren",
+        "description": "Kalender und Vorlage oder eigenes Muster auswählen. Höhere Priorität gewinnt.",
+        "data": {
+          "name": "Regelname",
+          "entities": "Kalender",
+          "preset": "Vorlage",
+          "enabled": "Aktiviert",
+          "priority": "Priorität (höher gewinnt)",
+          "language": "Ereignissprache",
+          "translate": "Titel übersetzen oder ersetzen",
+          "show_icon": "Symbol anzeigen",
+          "color_mode": "Farbziel",
+          "color": "Eigene Farbe (optional)",
+          "icon": "Eigenes Symbol (optional)",
+          "match_mode": "Eigener Vergleichstyp",
+          "pattern": "Ereignismuster",
+          "replacement": "Ersatztitel (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kalenderregel konfigurieren",
+        "description": "Kalender und Vorlage oder eigenes Muster auswählen. Höhere Priorität gewinnt.",
+        "data": {
+          "name": "Regelname",
+          "entities": "Kalender",
+          "preset": "Vorlage",
+          "enabled": "Aktiviert",
+          "priority": "Priorität (höher gewinnt)",
+          "language": "Ereignissprache",
+          "translate": "Titel übersetzen oder ersetzen",
+          "show_icon": "Symbol anzeigen",
+          "color_mode": "Farbziel",
+          "color": "Eigene Farbe (optional)",
+          "icon": "Eigenes Symbol (optional)",
+          "match_mode": "Eigener Vergleichstyp",
+          "pattern": "Ereignismuster",
+          "replacement": "Ersatztitel (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "selector": {
+    "preset": {
+      "options": {
+        "custom": "Eigene Regel",
+        "waste_lu": "Abfall Luxemburg",
+        "holidays_lu": "Feiertage Luxemburg",
+        "holidays_fr": "Feiertage Frankreich",
+        "holidays_de": "Feiertage Deutschland",
+        "holidays_ru": "Feiertage Russland",
+        "birthdays": "Geburtstage"
+      }
+    },
+    "color_mode": {
+      "options": {
+        "background": "Hintergrund",
+        "icon": "Nur Symbol",
+        "text": "Text",
+        "none": "Keine Farbe"
+      }
+    },
+    "match_mode": {
+      "options": {
+        "contains": "Enthält",
+        "exact": "Exakt",
+        "regex": "Einfacher regulärer Ausdruck"
+      }
+    },
+    "language": {
+      "options": {
+        "auto": "Automatisch",
+        "en": "English",
+        "ru": "Русский",
+        "fr": "Français",
+        "de": "Deutsch",
+        "lb": "Lëtzebuergesch",
+        "uk": "Українська",
+        "pt": "Português",
+        "it": "Italiano",
+        "es": "Español"
+      }
+    }
+  }
+}

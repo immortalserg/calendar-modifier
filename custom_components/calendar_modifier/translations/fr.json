@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer une règle de calendrier",
+        "description": "Sélectionnez les calendriers et un préréglage ou un motif. La priorité la plus élevée gagne.",
+        "data": {
+          "name": "Nom de la règle",
+          "entities": "Calendriers",
+          "preset": "Préréglage",
+          "enabled": "Activé",
+          "priority": "Priorité (la plus élevée gagne)",
+          "language": "Langue des événements",
+          "translate": "Traduire ou remplacer le titre",
+          "show_icon": "Afficher l’icône",
+          "color_mode": "Élément à colorer",
+          "color": "Couleur personnalisée (facultatif)",
+          "icon": "Icône personnalisée (facultatif)",
+          "match_mode": "Type de correspondance",
+          "pattern": "Motif du titre",
+          "replacement": "Nouveau titre (facultatif)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configurer une règle de calendrier",
+        "description": "Sélectionnez les calendriers et un préréglage ou un motif. La priorité la plus élevée gagne.",
+        "data": {
+          "name": "Nom de la règle",
+          "entities": "Calendriers",
+          "preset": "Préréglage",
+          "enabled": "Activé",
+          "priority": "Priorité (la plus élevée gagne)",
+          "language": "Langue des événements",
+          "translate": "Traduire ou remplacer le titre",
+          "show_icon": "Afficher l’icône",
+          "color_mode": "Élément à colorer",
+          "color": "Couleur personnalisée (facultatif)",
+          "icon": "Icône personnalisée (facultatif)",
+          "match_mode": "Type de correspondance",
+          "pattern": "Motif du titre",
+          "replacement": "Nouveau titre (facultatif)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "selector": {
+    "preset": {
+      "options": {
+        "custom": "Règle personnalisée",
+        "waste_lu": "Déchets du Luxembourg",
+        "holidays_lu": "Jours fériés Luxembourg",
+        "holidays_fr": "Jours fériés France",
+        "holidays_de": "Jours fériés Allemagne",
+        "holidays_ru": "Jours fériés Russie",
+        "birthdays": "Anniversaires"
+      }
+    },
+    "color_mode": {
+      "options": {
+        "background": "Fond",
+        "icon": "Icône seule",
+        "text": "Texte",
+        "none": "Sans couleur"
+      }
+    },
+    "match_mode": {
+      "options": {
+        "contains": "Contient",
+        "exact": "Correspondance exacte",
+        "regex": "Expression régulière simple"
+      }
+    },
+    "language": {
+      "options": {
+        "auto": "Automatique",
+        "en": "English",
+        "ru": "Русский",
+        "fr": "Français",
+        "de": "Deutsch",
+        "lb": "Lëtzebuergesch",
+        "uk": "Українська",
+        "pt": "Português",
+        "it": "Italiano",
+        "es": "Español"
+      }
+    }
+  }
+}

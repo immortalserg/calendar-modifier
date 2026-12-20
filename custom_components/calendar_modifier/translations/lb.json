@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kalennerreegel astellen",
+        "description": "Wielt Kalenneren an eng Virlag oder en eegent Muster.",
+        "data": {
+          "name": "Numm vun der Reegel",
+          "entities": "Kalenneren",
+          "preset": "Virlag",
+          "enabled": "Aktivéiert",
+          "priority": "Prioritéit (méi héich gewënnt)",
+          "language": "Sprooch vun den Evenementer",
+          "translate": "Titel iwwersetzen oder ersetzen",
+          "show_icon": "Ikon weisen",
+          "color_mode": "Faarfziel",
+          "color": "Eegen Faarf (optional)",
+          "icon": "Eegen Ikon (optional)",
+          "match_mode": "Typ vum Verglach",
+          "pattern": "Evenementsmuster",
+          "replacement": "Neien Titel (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kalennerreegel astellen",
+        "description": "Wielt Kalenneren an eng Virlag oder en eegent Muster.",
+        "data": {
+          "name": "Numm vun der Reegel",
+          "entities": "Kalenneren",
+          "preset": "Virlag",
+          "enabled": "Aktivéiert",
+          "priority": "Prioritéit (méi héich gewënnt)",
+          "language": "Sprooch vun den Evenementer",
+          "translate": "Titel iwwersetzen oder ersetzen",
+          "show_icon": "Ikon weisen",
+          "color_mode": "Faarfziel",
+          "color": "Eegen Faarf (optional)",
+          "icon": "Eegen Ikon (optional)",
+          "match_mode": "Typ vum Verglach",
+          "pattern": "Evenementsmuster",
+          "replacement": "Neien Titel (optional)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "selector": {
+    "preset": {
+      "options": {
+        "custom": "Eegen Reegel",
+        "waste_lu": "Offall Lëtzebuerg",
+        "holidays_lu": "Feierdeeg Lëtzebuerg",
+        "holidays_fr": "Feierdeeg Frankräich",
+        "holidays_de": "Feierdeeg Däitschland",
+        "holidays_ru": "Feierdeeg Russland",
+        "birthdays": "Gebuertsdeeg"
+      }
+    },
+    "color_mode": {
+      "options": {
+        "background": "Hannergrond",
+        "icon": "Nëmmen Ikon",
+        "text": "Text",
+        "none": "Keng Faarf"
+      }
+    },
+    "match_mode": {
+      "options": {
+        "contains": "Enthält",
+        "exact": "Genee",
+        "regex": "Einfachen regulären Ausdrock"
+      }
+    },
+    "language": {
+      "options": {
+        "auto": "Automatesch",
+        "en": "English",
+        "ru": "Русский",
+        "fr": "Français",
+        "de": "Deutsch",
+        "lb": "Lëtzebuergesch",
+        "uk": "Українська",
+        "pt": "Português",
+        "it": "Italiano",
+        "es": "Español"
+      }
+    }
+  }
+}
