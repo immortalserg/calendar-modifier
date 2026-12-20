@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Налаштувати правило календаря",
+        "description": "Виберіть календарі й набір або власний шаблон. Вищий пріоритет перемагає.",
+        "data": {
+          "name": "Назва правила",
+          "entities": "Календарі",
+          "preset": "Набір правил",
+          "enabled": "Увімкнено",
+          "priority": "Пріоритет (вищий перемагає)",
+          "language": "Мова подій",
+          "translate": "Перекладати або замінювати назву",
+          "show_icon": "Показувати іконку",
+          "color_mode": "Що фарбувати",
+          "color": "Власний колір (необов’язково)",
+          "icon": "Власна іконка (необов’язково)",
+          "match_mode": "Тип збігу для власного правила",
+          "pattern": "Шаблон назви події",
+          "replacement": "Нова назва (необов’язково)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Налаштувати правило календаря",
+        "description": "Виберіть календарі й набір або власний шаблон. Вищий пріоритет перемагає.",
+        "data": {
+          "name": "Назва правила",
+          "entities": "Календарі",
+          "preset": "Набір правил",
+          "enabled": "Увімкнено",
+          "priority": "Пріоритет (вищий перемагає)",
+          "language": "Мова подій",
+          "translate": "Перекладати або замінювати назву",
+          "show_icon": "Показувати іконку",
+          "color_mode": "Що фарбувати",
+          "color": "Власний колір (необов’язково)",
+          "icon": "Власна іконка (необов’язково)",
+          "match_mode": "Тип збігу для власного правила",
+          "pattern": "Шаблон назви події",
+          "replacement": "Нова назва (необов’язково)"
+        }
+      }
+    },
+    "error": {
+      "invalid_name": "Enter a rule name.",
+      "invalid_entities": "Select at least one calendar.",
+      "invalid_rule": "Invalid rule settings.",
+      "invalid_pattern": "Enter a custom pattern (1–160 characters).",
+      "invalid_regex": "Invalid regular expression: use a simple expression without groups or backreferences.",
+      "invalid_color": "Choose a valid RGB color.",
+      "invalid_icon": "Choose a valid MDI icon."
+    }
+  },
+  "selector": {
+    "preset": {
+      "options": {
+        "custom": "Власне правило",
+        "waste_lu": "Відходи Люксембургу",
+        "holidays_lu": "Свята Люксембургу",
+        "holidays_fr": "Свята Франції",
+        "holidays_de": "Свята Німеччини",
+        "holidays_ru": "Свята Росії",
+        "birthdays": "Дні народження"
+      }
+    },
+    "color_mode": {
+      "options": {
+        "background": "Фон",
+        "icon": "Лише іконка",
+        "text": "Текст",
+        "none": "Без кольору"
+      }
+    },
+    "match_mode": {
+      "options": {
+        "contains": "Містить",
+        "exact": "Точний збіг",
+        "regex": "Простий регулярний вираз"
+      }
+    },
+    "language": {
+      "options": {
+        "auto": "Автоматично",
+        "en": "English",
+        "ru": "Русский",
+        "fr": "Français",
+        "de": "Deutsch",
+        "lb": "Lëtzebuergesch",
+        "uk": "Українська",
+        "pt": "Português",
+        "it": "Italiano",
+        "es": "Español"
+      }
+    }
+  }
+}
